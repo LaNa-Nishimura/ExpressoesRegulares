@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Lana\\Desktop\\Atv1\\teste\\teste.csproj": {}
+    "C:\\Users\\Lana\\Desktop\\ExpressoesRegulares\\Atv1\\teste\\teste.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Lana\\Desktop\\Atv1\\teste\\teste.csproj": {
+    "C:\\Users\\Lana\\Desktop\\ExpressoesRegulares\\Atv1\\teste\\teste.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Lana\\Desktop\\Atv1\\teste\\teste.csproj",
+        "projectUniqueName": "C:\\Users\\Lana\\Desktop\\ExpressoesRegulares\\Atv1\\teste\\teste.csproj",
         "projectName": "teste",
-        "projectPath": "C:\\Users\\Lana\\Desktop\\Atv1\\teste\\teste.csproj",
+        "projectPath": "C:\\Users\\Lana\\Desktop\\ExpressoesRegulares\\Atv1\\teste\\teste.csproj",
         "packagesPath": "C:\\Users\\Lana\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Lana\\Desktop\\Atv1\\teste\\obj\\",
+        "outputPath": "C:\\Users\\Lana\\Desktop\\ExpressoesRegulares\\Atv1\\teste\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Lana\\AppData\\Roaming\\NuGet\\NuGet.Config",

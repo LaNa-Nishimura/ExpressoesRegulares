@@ -46,14 +46,23 @@ string[] linhas = File.ReadAllLines("entrada.txt");
     }
 }
 
-static void Procurar(string tipo, string texto, string padrao, int linha) {
+static void Procurar(string tipo, string texto, string padrao, int linha)
+{
     MatchCollection resultados =
         Regex.Matches(texto, padrao, RegexOptions.IgnoreCase);
 
     foreach (Match resultado in resultados)
     {
-        Console.WriteLine("---");
-        Console.WriteLine(tipo + ": " + resultado.Value + " | Linha: " + linha);
+        if (tipo == "Nome do aluno")
+        {
+            Console.WriteLine();
+            Console.WriteLine("------------------------------------------------");
+        }
+
+        Console.WriteLine(
+            tipo + ": " + resultado.Value +
+            " | Linha: " + linha);
     }
 }
+
 }
