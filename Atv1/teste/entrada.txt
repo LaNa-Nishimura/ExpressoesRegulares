@@ -1,0 +1,17 @@
+Aluno: Allana Paganini
+CEP: 89600-000
+CPF: 123.456.789-00
+CNPJ: 12.345.678/0001-90
+Email: aluno@unoesc.edu.br
+Telefone: (49) 99999-9999
+Placa: ABC-1234
+Placa Mercosul: ABC1D23
+
+Aluno: Bianca Maccarini
+CEP: 89600-111
+CPF: 123.456.789-11
+CNPJ: 12.345.678/0001-91
+Email: aluno2@unoesc.edu.br
+Telefone: (49) 99999-9998
+Placa: ABC-1235
+Placa Mercosul: ABC1D24
